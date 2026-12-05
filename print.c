@@ -1,4 +1,3 @@
-
 #include "apc.h"
 
 void print_list(Dlist *head)
