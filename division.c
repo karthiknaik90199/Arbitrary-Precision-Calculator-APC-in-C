@@ -1,4 +1,3 @@
-
 #include "apc.h"
 
 /* Insert a digit at the end */
