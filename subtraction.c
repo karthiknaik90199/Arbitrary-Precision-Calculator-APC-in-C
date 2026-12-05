@@ -1,4 +1,3 @@
-
 #include "apc.h"
 
 int subtraction(Dlist **head1, Dlist **tail1,
