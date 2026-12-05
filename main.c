@@ -1,4 +1,3 @@
-
 #include "apc.h"
 
 // Validate input number
