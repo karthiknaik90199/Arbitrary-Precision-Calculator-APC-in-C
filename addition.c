@@ -1,4 +1,3 @@
-
 #include "apc.h"
 
 int addition(Dlist **head1, Dlist **tail1,
